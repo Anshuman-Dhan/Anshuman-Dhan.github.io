@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Anshuman Dhan — study notes (demo)</title>
+      <link>https://anshuman-dhan.github.io/demo</link>
+      <description>Last 10 notes on Anshuman Dhan — study notes (demo)</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Study notes (demo)</title>
+    <link>https://anshuman-dhan.github.io/demo/</link>
+    <guid>https://anshuman-dhan.github.io/demo/</guid>
+    <description><![CDATA[ A small preview of work-in-progress study notes. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 15:37:37 GMT</pubDate>
+  </item><item>
+    <title>Alexandrov spaces</title>
+    <link>https://anshuman-dhan.github.io/demo/alexandrov-spaces</link>
+    <guid>https://anshuman-dhan.github.io/demo/alexandrov-spaces</guid>
+    <description><![CDATA[ Finite topological spaces and, more generally, Alexandrov spaces correspond exactly to preorders. A short standard explanation (sample page). ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Finite and countable sets: vocabulary and overview</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/finite-topology-vocabulary</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/finite-topology-vocabulary</guid>
+    <description><![CDATA[ Overview of what the sources document about topologies on finite and countable sets, the definitions of Alexandrov space, order of a space and discrete topology, and the questions of open singletons, isolated points and the name "discrete". ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Lineage overview: from GNNs to copresheaf networks</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/lineage-overview</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/lineage-overview</guid>
+    <description><![CDATA[ A map of how graph neural networks lead to topological neural networks, sheaf neural networks and copresheaf topological neural networks, with links to the model pages. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Combinatorial-complex neural networks and higher-order message passing (Hajij et al.)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-ccnn</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-ccnn</guid>
+    <description><![CDATA[ Higher-order message passing on combinatorial complexes with freely chosen neighbourhood functions, with the results of Hajij et al. (2022) and notes on TopoX and the position paper. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>ChebNet (Defferrard et al., 2016)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-chebnet</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-chebnet</guid>
+    <description><![CDATA[ Spectral graph convolution with Chebyshev polynomials of the rescaled Laplacian, which makes filters R-localised and computable by sparse recurrences, in the nine-item template with a worked example on G_star. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Graph attention network (GAT; Velickovic et al., 2018)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-gat</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-gat</guid>
+    <description><![CDATA[ GAT computes the weights of neighbour aggregation from the features by masked attention. This page gives the nine-item template, the paper's stated properties and results, and the source's worked examples on the running graph. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Graph convolutional network (Kipf and Welling, 2017)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-gcn</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-gcn</guid>
+    <description><![CDATA[ The GCN layer of Kipf and Welling, obtained from ChebNet by a first-order approximation, parameter tying and the renormalisation trick, in the nine-item template with a two-layer worked example on G_star. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Graph Isomorphism Network (Xu et al., 2019)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-gin</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-gin</guid>
+    <description><![CDATA[ GIN sums neighbour features with a weighted self term and applies an MLP, and reaches the 1-WL bound under injectivity conditions. This page gives the nine-item template, the paper's lemmas and theorems as restated in the source, and its worked examples. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>GraphSAGE (Hamilton, Ying, Leskovec, 2017)</title>
+    <link>https://anshuman-dhan.github.io/demo/sheaf/model-graphsage</link>
+    <guid>https://anshuman-dhan.github.io/demo/sheaf/model-graphsage</guid>
+    <description><![CDATA[ GraphSAGE learns an aggregation function over sampled neighbourhoods and is inductive. This page gives the nine-item template, the paper's theorem and lemmas on clustering coefficients, and the source's worked examples on the running graph. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
