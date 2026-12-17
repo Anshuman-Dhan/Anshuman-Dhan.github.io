@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="355.896pt" height="85.3632pt" viewBox="0 0 355.896 85.3632" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="355.896pt" height="126.3888pt" viewBox="0 0 355.896 126.3888" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,23 +20,29 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 85.3632 
-L 355.896 85.3632 
+   <path d="M 0 126.3888 
+L 355.896 126.3888 
 L 355.896 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
   </g>
   <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 109.314 32.148 
+L 121.032 32.148 
+L 121.032 32.148 
+" clip-path="url(#pa72469d6ed)" style="fill: none; stroke: #666666; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
    <g id="patch_2">
-    <path d="M 110.814467 36.55454 
-Q 121.033788 36.848071 130.135537 36.586549 
-" clip-path="url(#p903f23933a)" style="fill: none; stroke: #666666; stroke-linecap: round"/>
-    <path d="M 126.890903 35.079117 
-L 130.135537 36.586549 
-L 126.982811 38.277797 
+    <path d="M 121.032 32.148 
+Q 126.891 32.148 131.631966 32.148 
+" style="fill: none; stroke: #666666; stroke-linecap: round"/>
+    <path d="M 128.431966 30.548 
+L 131.631966 32.148 
+L 128.431966 33.748 
 z
-" clip-path="url(#p903f23933a)" style="fill: #666666; stroke: #666666; stroke-linecap: round"/>
+" style="fill: #666666; stroke: #666666; stroke-linecap: round"/>
    </g>
    <g id="text_1">
     <!-- 1982 -->
@@ -165,7 +171,7 @@ Q 18.918 18.288 18.918 21.6144
 L 18.918 42.6816 
 Q 18.918 46.008 22.266 46.008 
 z
-" clip-path="url(#p903f23933a)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pa72469d6ed)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_2">
     <!-- 1985 -->
@@ -214,7 +220,7 @@ Q 132.75 18.288 132.75 21.6144
 L 132.75 42.6816 
 Q 132.75 46.008 136.098 46.008 
 z
-" clip-path="url(#p903f23933a)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pa72469d6ed)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
     <!-- 2006 -->
@@ -289,7 +295,7 @@ Q 246.582 18.288 246.582 21.6144
 L 246.582 42.6816 
 Q 246.582 46.008 249.93 46.008 
 z
-" clip-path="url(#p903f23933a)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pa72469d6ed)" style="fill: #e3eefb; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_4">
     <!-- Hopfield -->
@@ -870,8 +876,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p903f23933a">
-   <rect x="7.2" y="7.2" width="341.496" height="70.9632"/>
+  <clipPath id="pa72469d6ed">
+   <rect x="7.2" y="7.2" width="341.496" height="111.9888"/>
   </clipPath>
  </defs>
 </svg>
