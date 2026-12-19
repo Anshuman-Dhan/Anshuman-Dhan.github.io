@@ -6,6 +6,12 @@
       <description>Last 10 notes on Topology of Neural Network Spaces</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Topology of Neural Network Spaces</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/</guid>
+    <description><![CDATA[ Study notes on neural networks, from threshold units to graph, simplicial and sheaf neural networks, with page-level citations and worked examples. ]]></description>
+    <pubDate>Sat, 19 Dec 2026 10:38:20 GMT</pubDate>
+  </item><item>
     <title>Backpropagation through time</title>
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-backpropagation-through-time</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-backpropagation-through-time</guid>
@@ -41,12 +47,6 @@
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-recursive-networks</guid>
     <description><![CDATA[ Study notes on published work. Source locators count PDF pages from the first page, including any cover. ]]></description>
     <pubDate>Tue, 15 Dec 2026 17:07:09 GMT</pubDate>
-  </item><item>
-    <title>Topology of Neural Network Spaces</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/</guid>
-    <description><![CDATA[ Study notes on neural networks, from threshold units to graph, simplicial and sheaf neural networks, with page-level citations and worked examples. ]]></description>
-    <pubDate>Tue, 15 Dec 2026 12:05:35 GMT</pubDate>
   </item><item>
     <title>Widrow and Hoff (1960): ADALINE and the error-driven adaption rule</title>
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-adaline</link>
