@@ -31,42 +31,42 @@ z
    <g id="patch_2">
     <path d="M 97.692167 45.5625 
 Q 103.106741 45.5625 107.179674 45.5625 
-" clip-path="url(#p68a86976d5)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
     <path d="M 103.179674 43.5625 
 L 107.179674 45.5625 
 L 103.179674 47.5625 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
     <path d="M 197.434667 45.5625 
 Q 202.849241 45.5625 206.922174 45.5625 
-" clip-path="url(#p68a86976d5)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
     <path d="M 202.922174 43.5625 
 L 206.922174 45.5625 
 L 202.922174 47.5625 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
     <path d="M 297.177167 45.5625 
 Q 302.591741 45.5625 306.664674 45.5625 
-" clip-path="url(#p68a86976d5)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
     <path d="M 302.664674 43.5625 
 L 306.664674 45.5625 
 L 302.664674 47.5625 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="patch_5">
     <path d="M 396.919667 45.5625 
 Q 402.334241 45.5625 406.407174 45.5625 
-" clip-path="url(#p68a86976d5)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: none; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
     <path d="M 402.407174 43.5625 
 L 406.407174 45.5625 
 L 402.407174 47.5625 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#pef3b135657)" style="fill: #666666; stroke: #666666; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 15.12825 59.373 
@@ -79,7 +79,7 @@ Q 10.01325 31.752 10.01325 36.867
 L 10.01325 54.258 
 Q 10.01325 59.373 15.12825 59.373 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #ffffff; stroke: #666666; stroke-linejoin: miter"/>
+" clip-path="url(#pef3b135657)" style="fill: #ffffff; stroke: #666666; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- per vertex -->
@@ -214,17 +214,17 @@ z
     </g>
    </g>
    <g id="patch_7">
-    <path d="M 114.87075 59.373 
-L 191.08425 59.373 
-Q 196.19925 59.373 196.19925 54.258 
-L 196.19925 36.867 
-Q 196.19925 31.752 191.08425 31.752 
-L 114.87075 31.752 
-Q 109.75575 31.752 109.75575 36.867 
-L 109.75575 54.258 
-Q 109.75575 59.373 114.87075 59.373 
+    <path d="M 110.9095 59.373 
+L 195.0455 59.373 
+Q 200.1605 59.373 200.1605 54.258 
+L 200.1605 36.867 
+Q 200.1605 31.752 195.0455 31.752 
+L 110.9095 31.752 
+Q 105.7945 31.752 105.7945 36.867 
+L 105.7945 54.258 
+Q 105.7945 59.373 110.9095 59.373 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pef3b135657)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_2">
     <!-- $D_uS_u$, $\ell_{2,1}$ penalty -->
@@ -486,7 +486,7 @@ Q 209.49825 31.752 209.49825 36.867
 L 209.49825 54.258 
 Q 209.49825 59.373 214.61325 59.373 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pef3b135657)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
     <!-- SVD of $D_u\hat{\mathsf{C}}_{uv}D_v^{\mathsf{T}}$ -->
@@ -797,7 +797,7 @@ Q 309.24075 31.752 309.24075 36.867
 L 309.24075 54.258 
 Q 309.24075 59.373 314.35575 59.373 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
+" clip-path="url(#pef3b135657)" style="fill: #eaf2fc; stroke: #257de0; stroke-linejoin: miter"/>
    </g>
    <g id="text_4">
     <!-- keep the $E_0$ smallest -->
@@ -936,7 +936,7 @@ Q 408.98325 31.752 408.98325 36.867
 L 408.98325 54.258 
 Q 408.98325 59.373 414.09825 59.373 
 z
-" clip-path="url(#p68a86976d5)" style="fill: #ffffff; stroke: #666666; stroke-linejoin: miter"/>
+" clip-path="url(#pef3b135657)" style="fill: #ffffff; stroke: #666666; stroke-linejoin: miter"/>
    </g>
    <g id="text_5">
     <!-- edges + orthogonal maps -->
@@ -1588,7 +1588,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p68a86976d5">
+  <clipPath id="pef3b135657">
    <rect x="7.2" y="7.2" width="491.04" height="94.6275"/>
   </clipPath>
  </defs>
