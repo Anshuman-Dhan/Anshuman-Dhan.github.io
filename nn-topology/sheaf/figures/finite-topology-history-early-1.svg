@@ -40,7 +40,7 @@ C 101.747034 106.228003 109.855616 113.142289 120.98128 116.36579
 C 132.106943 119.589291 145.341326 118.858822 157.76971 114.33526 
 L 157.76971 114.33526 
 z
-" clip-path="url(#p6d42efb616)" style="fill: none; stroke: #257de0; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pf97720dfc6)" style="fill: none; stroke: #257de0; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 86.80529 114.33526 
@@ -54,7 +54,7 @@ C 49.100675 72.114059 50.867791 82.622805 57.318517 92.243589
 C 63.769243 101.864373 74.376906 109.811698 86.80529 114.33526 
 L 86.80529 114.33526 
 z
-" clip-path="url(#p6d42efb616)" style="fill: none; stroke: #f47230; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pf97720dfc6)" style="fill: none; stroke: #f47230; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 122.2875 82.006875 
@@ -68,11 +68,11 @@ C 66.661875 59.455958 72.522942 67.262781 82.954243 73.017982
 C 93.385545 78.773183 107.535412 82.006875 122.2875 82.006875 
 L 122.2875 82.006875 
 z
-" clip-path="url(#p6d42efb616)" style="fill: none; stroke: #00b894; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pf97720dfc6)" style="fill: none; stroke: #00b894; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <defs>
-     <path id="m153280ddf1" d="M 0 2.5 
+     <path id="m8d462b935f" d="M 0 2.5 
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
 C 2.236584 1.29895 2.5 0.663008 2.5 0 
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
@@ -84,18 +84,18 @@ C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
 " style="stroke: #191919"/>
     </defs>
-    <g clip-path="url(#p6d42efb616)">
-     <use xlink:href="#m153280ddf1" x="57.07125" y="37.89" style="fill: #191919; stroke: #191919"/>
+    <g clip-path="url(#pf97720dfc6)">
+     <use xlink:href="#m8d462b935f" x="57.07125" y="37.89" style="fill: #191919; stroke: #191919"/>
     </g>
    </g>
    <g id="line2d_2">
-    <g clip-path="url(#p6d42efb616)">
-     <use xlink:href="#m153280ddf1" x="191.34" y="37.89" style="fill: #191919; stroke: #191919"/>
+    <g clip-path="url(#pf97720dfc6)">
+     <use xlink:href="#m8d462b935f" x="191.34" y="37.89" style="fill: #191919; stroke: #191919"/>
     </g>
    </g>
    <g id="line2d_3">
-    <g clip-path="url(#p6d42efb616)">
-     <use xlink:href="#m153280ddf1" x="122.2875" y="129.96" style="fill: #191919; stroke: #191919"/>
+    <g clip-path="url(#pf97720dfc6)">
+     <use xlink:href="#m8d462b935f" x="122.2875" y="129.96" style="fill: #191919; stroke: #191919"/>
     </g>
    </g>
    <g id="text_1">
@@ -329,18 +329,18 @@ C 115.423423 68.429773 114.615 70.381479 114.615 72.41625
 C 114.615 74.451021 115.423423 76.402727 116.862223 77.841527 
 C 118.301023 79.280327 120.252729 80.08875 122.2875 80.08875 
 z
-" clip-path="url(#p6d42efb616)" style="fill: #fde9df; stroke: #191919; stroke-linejoin: miter"/>
+" clip-path="url(#pf97720dfc6)" style="fill: #fde9df; stroke: #191919; stroke-linejoin: miter"/>
    </g>
    <g id="text_4">
     <!-- $y_1$ -->
-    <g style="fill: #191919" transform="translate(52.25625 51.633141) scale(0.09 -0.09)">
+    <g style="fill: #191919" transform="translate(52.25625 29.973516) scale(0.09 -0.09)">
      <use xlink:href="#DejaVuSans-Oblique-5c" transform="translate(0 0.3125)"/>
      <use xlink:href="#DejaVuSans-14" transform="translate(59.179688 -14.687451) scale(0.7)"/>
     </g>
    </g>
    <g id="text_5">
     <!-- $y_2$ -->
-    <g style="fill: #191919" transform="translate(186.525 51.633141) scale(0.09 -0.09)">
+    <g style="fill: #191919" transform="translate(186.525 29.973516) scale(0.09 -0.09)">
      <use xlink:href="#DejaVuSans-Oblique-5c" transform="translate(0 0.3125)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(59.179688 -14.687451) scale(0.7)"/>
     </g>
@@ -887,7 +887,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p6d42efb616">
+  <clipPath id="pf97720dfc6">
    <rect x="7.2" y="7.2" width="368.28" height="141.94125"/>
   </clipPath>
  </defs>

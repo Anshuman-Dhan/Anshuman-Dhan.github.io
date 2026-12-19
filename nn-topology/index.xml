@@ -52,19 +52,19 @@
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-adaline</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-adaline</guid>
     <description><![CDATA[ ADALINE: a single adaptive linear threshold element trained one pattern at a time by steepest descent on the error measured before the quantizer, with a misadjustment formula tested on noisy 3x3 patterns. Study notes. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:30:00 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>Attention (Bahdanau, Cho and Bengio, ICLR 2015) and the Transformer (Vaswani et al., NIPS 2017)</title>
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</guid>
     <description><![CDATA[ Study notes on soft alignment in neural machine translation, and on the Transformer’s scaled dot-product attention. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:30:00 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>Rumelhart, Hinton and Williams (1986): back-propagation in layered networks</title>
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-backpropagation-mlp</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-backpropagation-mlp</guid>
     <description><![CDATA[ Back-propagation: gradient descent on the squared output error of a layered network of logistic units, with derivatives passed backwards layer by layer, so that hidden units learn features. Study notes. ]]></description>
-    <pubDate>Mon, 14 Dec 2026 18:30:00 GMT</pubDate>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
