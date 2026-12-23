@@ -10,61 +10,61 @@
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/01-rings</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/01-rings</guid>
     <description><![CDATA[ Identify what vanishes under a ring map and compute with integer ideals. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Polynomial rings, orders and division</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/02-division</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/02-division</guid>
     <description><![CDATA[ Choose a leading term and see why polynomial algorithms terminate. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Gröbner bases and Buchberger’s algorithm</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/03-bases</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/03-bases</guid>
     <description><![CDATA[ Repair a failed membership test by resolving cancellations. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Elimination and membership tests</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/04-computations</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/04-computations</guid>
     <description><![CDATA[ Recover curve equations and test whether a power belongs to an ideal. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Affine varieties and the Nullstellensatz</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/05-geometry</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/05-geometry</guid>
     <description><![CDATA[ Pass between polynomial equations and their common zeros. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Computational ideal theory</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/</guid>
     <description><![CDATA[ Study notes from ring theory to Gröbner bases and affine varieties. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>References and reading guide</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/references</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/references</guid>
     <description><![CDATA[ Find the proofs in lecture notes and choose a textbook. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Worked examples in Python</title>
     <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/worked-examples</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/worked-examples</guid>
     <description><![CDATA[ Reproduce three calculations over the rational numbers. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Topology of Neural Network Spaces</title>
     <link>https://anshuman-dhan.github.io/nn-topology/</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/</guid>
     <description><![CDATA[ Study notes on neural networks, from threshold units to graph, simplicial and sheaf neural networks, with page-level citations and worked examples. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
   </item><item>
     <title>Attention (Bahdanau, Cho and Bengio, ICLR 2015) and the Transformer (Vaswani et al., NIPS 2017)</title>
     <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</link>
     <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</guid>
     <description><![CDATA[ Study notes on soft alignment in neural machine translation, and on the Transformer’s scaled dot-product attention. ]]></description>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
