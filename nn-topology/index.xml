@@ -6,65 +6,65 @@
       <description>Last 10 notes on Topology of Neural Network Spaces</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Bundle neural networks (Bamberger et al., 2025)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-bundle-nn</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-bundle-nn</guid>
-    <description><![CDATA[ Study notes on BuNN (ICLR 2025): a sheaf network on a flat orthogonal bundle given by learned vertex frames, whose diffusion is the graph heat kernel conjugated by the frames, so one layer reaches the whole graph; the nine items, the paper's own synthetic, heterophilic and long-range benchmark numbers, the published lemmas and theorems separated from our arguments, a worked layer on G-star and the Lemma 3.1 check with script output, and the scope limits. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Rings, ideals and quotients</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/01-rings</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/01-rings</guid>
+    <description><![CDATA[ Identify what vanishes under a ring map and compute with integer ideals. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Sheaf neural networks with connection Laplacians (Barbero et al., 2022)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-connection-laplacian</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-connection-laplacian</guid>
-    <description><![CDATA[ Study notes on Conn-NSD of Barbero et al. (ICML 2022 workshop): an orthogonal sheaf precomputed once from the raw features by local PCA and Procrustes alignment, then NSD-style layers with one fixed normalised connection Laplacian; the nine items, the paper's own accuracy and run-time tables, what is published against what is ours (the Procrustes proof, the toy), a worked example on G-star with its script output, and the scope limits. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Polynomial rings, orders and division</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/02-division</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/02-division</guid>
+    <description><![CDATA[ Choose a leading term and see why polynomial algorithms terminate. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Ribeiro et al.: Cooperative Sheaf Neural Networks (CSNN)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-cooperative-sheaf-nn</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-cooperative-sheaf-nn</guid>
-    <description><![CDATA[ Study notes on CSNN, a sheaf network that gives every vertex separate source and target maps on a directed version of the graph, so that a vertex can listen, propagate, both or neither: the operator account and nine-item template, the paper's benchmark tables, the published propositions separated from our arguments, a scripted worked example on the running graph, and the gaps the paper leaves open. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Gröbner bases and Buchberger’s algorithm</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/03-bases</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/03-bases</guid>
+    <description><![CDATA[ Repair a failed membership test by resolving cancellations. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>CTNN: results and examples from Hajij et al.</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-ctnn-2</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-ctnn-2</guid>
-    <description><![CDATA[ Study notes on the theorems of Hajij et al. 2025 (copresheaf networks) and 2023 (combinatorial complexes) as collected in the compilation, with each paper's own benchmark tables, labelled Why-earlier arguments, a scripted directed-edge example (Laplacian, kernel, energy decay) and a scripted higher-order message-passing example. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Elimination and membership tests</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/04-computations</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/04-computations</guid>
+    <description><![CDATA[ Recover curve equations and test whether a power belongs to an ideal. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Hansen–Ghrist: spectral theory of cellular sheaves (2019)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-hansen-ghrist-spectral-theory</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-hansen-ghrist-spectral-theory</guid>
-    <description><![CDATA[ Study notes on the background paper that builds the sheaf coboundary, cohomology and Hodge Laplacian used by every sheaf model: the paper's theorems (Hodge isomorphism, harmonic extension, maximum modulus, spectral bounds, heat flow) kept verbatim, the paper's own application sketches (it has no experiments), published results separated from our arguments, worked examples with script output, and the scope limits and GAPs. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Affine varieties and the Nullstellensatz</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/05-geometry</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/05-geometry</guid>
+    <description><![CDATA[ Pass between polynomial equations and their common zeros. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Heterogeneous Sheaf Neural Networks (Braithwaite et al., 2026)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-heterogeneous-sheaf-nn</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-heterogeneous-sheaf-nn</guid>
-    <description><![CDATA[ Study notes on HetSheaf, sheaf neural networks for graphs with node and edge types whose restriction maps are predicted from features and types, and SheafPool, a gauge-compatible graph readout: the operators and nine items, the paper's own benchmark numbers (node classification, link prediction, graph classification), the published theorems on gauge invariance against our own arguments, a worked layer and readout on G-star with its script output, and the paper's stated limits. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Computational ideal theory</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/</guid>
+    <description><![CDATA[ Study notes from ring theory to Gröbner bases and affine varieties. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Gebhart–Hansen–Schrater: Knowledge Sheaves (AISTATS 2023)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-knowledge-sheaves</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-knowledge-sheaves</guid>
-    <description><![CDATA[ Study notes on Knowledge Sheaves (AISTATS 2023): knowledge-graph embedding with a learned sheaf on a relation schema pulled back to the knowledge graph, scoring by the sheaf Dirichlet energy and answering multi-hop queries by harmonic extension (Schur complement); the nine items, the paper's own NELL-995 and FB15k-237 query numbers, the published statements separated from our arguments, a worked two-hop query on G-star with script output, and the scope limits. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>References and reading guide</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/references</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/references</guid>
+    <description><![CDATA[ Find the proofs in lecture notes and choose a textbook. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Neural sheaf propagation (Suk et al., 2022) - not verified</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-neural-sheaf-propagation</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-neural-sheaf-propagation</guid>
-    <description><![CDATA[ Study notes on Neural Sheaf Propagation, a wave-based (second-order) variant of neural sheaf diffusion proposed in the NeurReps 2022 workshop paper Surfing on the Neural Sheaf. The paper itself is not in the library, so nothing is transcribed from it; the page records the abstract-level motivation, what two library papers say about the model (marked secondary), a toy of our own that shows the first-order versus second-order mechanism only, and the gaps. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Worked examples in Python</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/worked-examples</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/computational-ideal-theory/worked-examples</guid>
+    <description><![CDATA[ Reproduce three calculations over the rational numbers. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Nonlinear sheaf diffusion (Zaghen, 2024)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-nonlinear-sheaf-diffusion</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-nonlinear-sheaf-diffusion</guid>
-    <description><![CDATA[ Study notes on nonlinear sheaf diffusion: neural sheaf diffusion with a nonlinear, edge-by-edge response to the disagreement stored in the edge stalks, written as a gradient flow of an edge-potential energy. Operator account from Zaghen's Master's thesis, the workshop paper's synthetic and real-world results with their caveats, labelled arguments, and scripted worked examples. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Topology of Neural Network Spaces</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/</guid>
+    <description><![CDATA[ Study notes on neural networks, from threshold units to graph, simplicial and sheaf neural networks, with page-level citations and worked examples. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Polynomial Neural Sheaf Diffusion (Borgi, Silvestri and Liò, 2025)</title>
-    <link>https://anshuman-dhan.github.io/nn-topology/sheaf/model-polynomial-nsd</link>
-    <guid>https://anshuman-dhan.github.io/nn-topology/sheaf/model-polynomial-nsd</guid>
-    <description><![CDATA[ Study notes on PolyNSD, neural sheaf diffusion whose layer operator is a learned convex Chebyshev mixture of the rescaled sheaf Laplacian: the operator account and nine-item template, the paper's benchmark tables, the published propositions separated from our corrections (including a flaw in the paper's Proposition 11 surjectivity claim), a scripted worked layer on the running graph, and the gaps the pages leave open. ]]></description>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    <title>Attention (Bahdanau, Cho and Bengio, ICLR 2015) and the Transformer (Vaswani et al., NIPS 2017)</title>
+    <link>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology/ann-history/ann-attention-transformer</guid>
+    <description><![CDATA[ Study notes on soft alignment in neural machine translation, and on the Transformer’s scaled dot-product attention. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>
