@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Topology of Neural Network Spaces</title>
+      <link>https://anshuman-dhan.github.io/nn-topology-preview</link>
+      <description>Last 10 notes on Topology of Neural Network Spaces</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Invitation to neuroalgebraic geometry: parameters, functions and neuromanifolds</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/01-invitation-and-neuromanifolds</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/01-invitation-and-neuromanifolds</guid>
+    <description><![CDATA[ The parameter-to-function map, neuromanifolds and neurovarieties, and the questions neuroalgebraic geometry asks. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Polynomial networks and neurovarieties</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/02-polynomial-networks-and-neurovarieties</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/02-polynomial-networks-and-neurovarieties</guid>
+    <description><![CDATA[ Weights to polynomials: neurovariety dimension, filling, symmetries, activation thresholds and identifiability, with an exact toy. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Tropical geometry of ReLU networks</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/03-tropical-geometry-of-relu-networks</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/03-tropical-geometry-of-relu-networks</guid>
+    <description><![CDATA[ ReLU networks with integer weights as tropical rational functions, region counts and bounds, bent hyperplanes, real tropical geometry and topological complexity, with an exact toy. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Algebraic invariants and singularities</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/04-algebraic-invariants-and-singularities</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/04-algebraic-invariants-and-singularities</guid>
+    <description><![CDATA[ Dimension, degree, ED degree, discriminants and singular points of a neurovariety, with an exact toy that counts critical points of a distance function. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Optimization and loss landscapes</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/05-optimization-and-loss-landscapes</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/05-optimization-and-loss-landscapes</guid>
+    <description><![CDATA[ Pure versus spurious critical points, linear networks as determinantal varieties, and a toy enumeration of critical points. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Weight sharing, convolutions, self-attention and equivariance</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/06-modern-architectures-attention-and-equivariance</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/06-modern-architectures-attention-and-equivariance</guid>
+    <description><![CDATA[ Convolution as polynomial multiplication, lightning self-attention and permutation-invariant linear maps: dimensions, symmetries and an exact modular-rank toy. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Open problems, computer algebra and bridges to the rest of the repository</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/07-open-problems-and-connections</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/07-open-problems-and-connections</guid>
+    <description><![CDATA[ What the primer and the library papers leave open, which computer-algebra tools the papers use, and how elimination and the Nullstellensatz connect to computational ideal theory. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Neuroalgebraic geometry</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/</guid>
+    <description><![CDATA[ Study notes on neuromanifolds, neurovarieties, tropical geometry and loss landscapes. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Papers and resources</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/papers-and-resources</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/neuroalgebraic-geometry/papers-and-resources</guid>
+    <description><![CDATA[ Annotated bibliography for the neuroalgebraic geometry notes, with local paths and GAPs. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Rings, ideals and quotients</title>
+    <link>https://anshuman-dhan.github.io/nn-topology-preview/computational-ideal-theory/01-rings</link>
+    <guid>https://anshuman-dhan.github.io/nn-topology-preview/computational-ideal-theory/01-rings</guid>
+    <description><![CDATA[ Identify what vanishes under a ring map and compute with integer ideals. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
